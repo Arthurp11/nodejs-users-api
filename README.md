@@ -1,66 +1,148 @@
-# Nodejs-users-api
+# 🚀 Users API
 
-This project is the backend of a user register page
+Uma API REST desenvolvida com **Node.js**, utilizando boas práticas de arquitetura, integração com banco de dados e validação de dados.
 
----
-## Requirements
+## ✨ Funcionalidades
 
-For development, you will only need Node.js and a node global package, Yarn, installed in your environement.
-
-### Node
-- #### Node installation on Windows
-
-  Just go on [official Node.js website](https://nodejs.org/) and download the installer.
-Also, be sure to have `git` available in your PATH, `npm` might need it (You can find git [here](https://git-scm.com/)).
-
-- #### Node installation on Ubuntu
-
-  You can install nodejs and npm easily with apt install, just run the following commands.
-
-      $ sudo apt install nodejs
-      $ sudo apt install npm
-
-- #### Other Operating Systems
-  You can find more information about the installation on the [official Node.js website](https://nodejs.org/) and the [official NPM website](https://npmjs.org/).
-
-If the installation was successful, you should be able to run the following command.
-
-    $ node --version
-    v8.11.3
-
-    $ npm --version
-    6.1.0
-
-If you need to update `npm`, you can make it using `npm`! Cool right? After running the following command, just open again the command line and be happy.
-
-    $ npm install npm -g
-
-###
-### Yarn installation
-  After installing node, this project will need yarn too, so just run the following command.
-
-      $ npm install -g yarn
+- 📌 CRUD de usuários
+- 🗄️ Integração com PostgreSQL
+- 🔄 ORM com Prisma
+- ✅ Validação de dados
+- 📦 Estrutura organizada por camadas
+- 🌐 API REST
 
 ---
 
-## Install
+## 🛠️ Tecnologias
 
-    $ git clone https://github.com/YOUR_USERNAME/PROJECT_TITLE
-    $ cd PROJECT_TITLE
-    $ yarn install
+- Node.js
+- Express.js
+- Prisma ORM
+- PostgreSQL
+- Dotenv
 
-## Configure app
+---
 
-Open `a/nice/path/to/a.file` then edit it with your settings. You will need:
+## 📁 Estrutura do Projeto
 
-- A setting;
-- Another setting;
-- One more setting;
+```text
+.
+├── prisma/
+│   ├── migrations/
+│   └── schema.prisma
+├── src/
+│   └── server.js
+├── .env
+├── .gitignore
+├── package.json
+└── README.md
+```
 
-## Running the project
+---
 
-    $ yarn start
+## ⚙️ Pré-requisitos
 
-## Simple build for production
+Antes de iniciar, certifique-se de possuir instalado:
 
-    $ yarn build
+- Node.js 18+
+- PostgreSQL
+- npm
+
+---
+
+## 🚀 Instalação
+
+Clone o repositório:
+
+```bash
+git clone https://github.com/seu-usuario/nodejs-users-api.git
+```
+
+Entre na pasta:
+
+```bash
+cd users-api
+```
+
+Instale as dependências:
+
+```bash
+npm install
+```
+
+---
+
+## 🔐 Configuração
+
+Crie um arquivo `.env` na raiz do projeto.
+
+Exemplo:
+
+```env
+DATABASE_URL="postgresql://postgres:senha@localhost:5432/users_api"
+PORT=3000
+```
+
+---
+
+## 🗄️ Banco de Dados
+
+Execute as migrations:
+
+```bash
+npx prisma migrate dev
+```
+
+Gerar o Prisma Client:
+
+```bash
+npx prisma generate
+```
+
+---
+
+## ▶️ Executando a aplicação
+
+Modo desenvolvimento:
+
+```bash
+npm run dev
+```
+
+Modo produção:
+
+```bash
+npm start
+```
+
+A aplicação ficará disponível em:
+
+```
+http://localhost:3000
+```
+
+---
+
+## 📚 Scripts
+
+| Comando | Descrição |
+|----------|-----------|
+| `npm run dev` | Inicia o servidor em modo desenvolvimento |
+| `npm start` | Inicia o servidor |
+| `npx prisma migrate dev` | Executa migrations |
+| `npx prisma generate` | Gera o Prisma Client |
+
+---
+
+## 📌 Tecnologias Utilizadas
+
+- Express
+- Prisma
+- PostgreSQL
+- Node.js
+
+---
+
+## 👨‍💻 Autor
+
+Desenvolvido por **Arthur Primo**.
